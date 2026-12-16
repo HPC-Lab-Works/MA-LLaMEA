@@ -1,0 +1,5 @@
+numpy
+scipy
+ioh==0.4.2
+cma==4.6.0
+matplotlib

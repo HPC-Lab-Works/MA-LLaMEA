@@ -1,0 +1,16 @@
+\begin{table}[!t]
+\centering
+\caption{Ablation of the MA-LLaMEA agents (Performance Agent and Coordinator present in all configurations).}
+\label{tab:ablation}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\hline
+Configuration & Discovery AOCC & Unseen 5-D AOCC & $V$ (\%) & LLM calls & Hours \\
+\hline
+Generator only & 0.355 $\pm$ 0.135 & 0.348 $\pm$ 0.131 & 92.6 & 100 & 1.4 \\
++ Reviewer & 0.338 $\pm$ 0.093 & 0.330 $\pm$ 0.089 & 89.4 & 200 & 2.9 \\
++ Reviewer + Debug & 0.347 $\pm$ 0.087 & 0.341 $\pm$ 0.077 & 95.8 & 204 & 3.3 \\
+MA-LLaMEA & 0.482 $\pm$ 0.073 & 0.472 $\pm$ 0.071 & 93.2 & 311 & 2.5 \\
+\hline
+\end{tabular}}
+\end{table}

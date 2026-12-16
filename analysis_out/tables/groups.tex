@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\centering
+\caption{AOCC by BBOB function group (5-D, unseen instances).}
+\label{tab:groups}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\hline
+Method & Separable & Low/mod. cond. & High cond. & Multimodal (adequate) & Multimodal (weak) \\
+\hline
+MA-LLaMEA & 0.572 & 0.646 & 0.610 & 0.318 & 0.251 \\
+LLaMEA (1+1) & 0.580 & 0.532 & 0.420 & 0.268 & 0.296 \\
+EoH-style & 0.564 & 0.557 & 0.417 & 0.228 & 0.295 \\
+LLM random search & 0.613 & 0.557 & 0.528 & 0.187 & 0.307 \\
+Generator only & 0.486 & 0.450 & 0.335 & 0.245 & 0.244 \\
++ Reviewer & 0.541 & 0.366 & 0.256 & 0.232 & 0.260 \\
++ Reviewer + Debug & 0.524 & 0.415 & 0.280 & 0.240 & 0.262 \\
+CMA-ES (IPOP) & 0.618 & 0.878 & 0.842 & 0.403 & 0.291 \\
+DE & 0.215 & 0.252 & 0.187 & 0.175 & 0.236 \\
+PSO & 0.540 & 0.339 & 0.177 & 0.257 & 0.267 \\
+\hline
+\end{tabular}}
+\end{table}

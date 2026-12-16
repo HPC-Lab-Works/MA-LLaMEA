@@ -1,0 +1,78 @@
+{
+  "llm": {
+    "backend": "mock",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5-coder:32b",
+    "temperature": 0.8,
+    "num_ctx": 32768,
+    "request_timeout_s": 900,
+    "keep_alive": -1,
+    "max_output_tokens": 6144,
+    "timeout_retries": 3
+  },
+  "discovery": {
+    "methods": [
+      "MA-LLaMEA",
+      "LLaMEA",
+      "EoH",
+      "RS",
+      "MA-G",
+      "MA-GR",
+      "MA-GRD"
+    ],
+    "runs": 1,
+    "candidates_per_run": 4,
+    "dim": 5,
+    "budget": 1000,
+    "functions": [
+      1,
+      8,
+      15,
+      21
+    ],
+    "instances": [
+      1
+    ],
+    "seeds": [
+      0
+    ],
+    "workers": 4,
+    "eval_timeout_s": 120
+  },
+  "agents": {
+    "debug_max_fixes": 2,
+    "smoke_functions": [
+      1,
+      8,
+      10,
+      15,
+      21
+    ],
+    "smoke_budget": 200,
+    "smoke_timeout_s": 60,
+    "ucb_c": 1.0,
+    "stagnation_limit": 10
+  },
+  "eoh": {
+    "population_size": 4
+  },
+  "final_eval": {
+    "dims": [
+      5
+    ],
+    "budget": 1000,
+    "instances": [
+      4
+    ],
+    "seeds": [
+      0
+    ],
+    "baselines": [
+      "CMA-ES",
+      "DE",
+      "PSO"
+    ],
+    "eval_timeout_s": 300
+  },
+  "results_dir": "results_mock"
+}

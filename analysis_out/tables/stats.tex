@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\caption{Holm-corrected $p$-values of two-sided tests comparing MA-LLaMEA with each method. (+): higher median for MA-LLaMEA, ($-$): higher median for the other method, bold: significant at $\alpha = 0.05$. MWU: Mann-Whitney U test on the best AOCC of the five discovery runs. W: Wilcoxon signed-rank test on the 24 per-function AOCC values on unseen instances.}
+\label{tab:stats}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\hline
+Versus & Discovery (MWU) & Unseen 5-D (W) & Unseen 10-D (W) & Unseen 20-D (W) \\
+\hline
+LLaMEA (1+1) & 1.000 (+) & 0.147 (+) & \textbf{$<$0.001 (+)} & 0.581 (+) \\
+EoH-style & 1.000 (+) & \textbf{0.045 (+)} & 1.000 (+) & 1.000 ($-$) \\
+LLM random search & 1.000 (+) & 1.000 ($-$) & 1.000 ($-$) & 0.094 ($-$) \\
+Generator only & 1.000 (+) & \textbf{$<$0.001 (+)} & \textbf{$<$0.001 (+)} & \textbf{0.010 (+)} \\
++ Reviewer & 0.667 (+) & \textbf{0.007 (+)} & \textbf{$<$0.001 (+)} & 0.093 (+) \\
++ Reviewer + Debug & 1.000 (+) & \textbf{0.016 (+)} & 0.091 (+) & 1.000 ($-$) \\
+CMA-ES (IPOP) & -- & \textbf{$<$0.001 ($-$)} & \textbf{$<$0.001 ($-$)} & \textbf{$<$0.001 ($-$)} \\
+DE & -- & \textbf{$<$0.001 (+)} & \textbf{$<$0.001 (+)} & \textbf{0.001 (+)} \\
+PSO & -- & 0.093 (+) & 1.000 (+) & 0.112 ($-$) \\
+\hline
+\end{tabular}}
+\end{table}

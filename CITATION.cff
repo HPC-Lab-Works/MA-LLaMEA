@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "MA-LLaMEA: A Collaborative Multi-Agent Large Language Model Evolutionary Algorithm for Automated Metaheuristic Design"
+authors:
+  - family-names: Kumar
+    given-names: Bhupendera
+  - family-names: Kumar
+    given-names: Vivek
+    orcid: "https://orcid.org/0000-0001-8868-335X"
+  - family-names: Balusamy
+    given-names: Balamurugan
+    orcid: "https://orcid.org/0000-0003-2805-4951"
+license: MIT

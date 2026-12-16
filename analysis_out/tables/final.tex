@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\centering
+\caption{AOCC of the best discovered algorithms on unseen BBOB instances (5 instances, 5 seeds, budget 10000). LLM-based methods: mean $\pm$ standard deviation over the best algorithm of each discovery run.}
+\label{tab:final}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\hline
+Method & 5-D & 10-D & 20-D \\
+\hline
+MA-LLaMEA & 0.472 $\pm$ 0.071 & 0.209 $\pm$ 0.044 & 0.087 $\pm$ 0.020 \\
+LLaMEA (1+1) & 0.414 $\pm$ 0.130 & 0.177 $\pm$ 0.072 & 0.079 $\pm$ 0.041 \\
+EoH-style & 0.406 $\pm$ 0.089 & 0.193 $\pm$ 0.095 & 0.094 $\pm$ 0.091 \\
+LLM random search & 0.433 $\pm$ 0.060 & 0.251 $\pm$ 0.095 & 0.153 $\pm$ 0.104 \\
+Generator only & 0.348 $\pm$ 0.131 & 0.160 $\pm$ 0.057 & 0.069 $\pm$ 0.020 \\
++ Reviewer & 0.330 $\pm$ 0.089 & 0.144 $\pm$ 0.046 & 0.063 $\pm$ 0.021 \\
++ Reviewer + Debug & 0.341 $\pm$ 0.077 & 0.171 $\pm$ 0.024 & 0.083 $\pm$ 0.008 \\
+CMA-ES (IPOP) & 0.595 & 0.420 & 0.208 \\
+DE & 0.211 & 0.094 & 0.037 \\
+PSO & 0.315 & 0.196 & 0.102 \\
+\hline
+\end{tabular}}
+\end{table}

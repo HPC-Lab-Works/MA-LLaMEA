@@ -1,0 +1,19 @@
+\begin{table*}[!t]
+\centering
+\caption{Algorithm discovery on BBOB (5-D): best AOCC found per run (mean $\pm$ standard deviation over runs), validity rate $V$, structural diversity $D$, and cost per run.}
+\label{tab:discovery}
+{%
+\begin{tabular}{lccccccc}
+\hline
+Method & Runs & Best AOCC $\uparrow$ & $V$ (\%) $\uparrow$ & $D$ & LLM calls & Tokens (M) & Hours \\
+\hline
+MA-LLaMEA & 5 & 0.482 $\pm$ 0.073 & 93.2 & 0.470 $\pm$ 0.052 & 311 & 0.67 & 2.5 \\
+LLaMEA (1+1) & 5 & 0.426 $\pm$ 0.136 & 93.4 & 0.377 $\pm$ 0.035 & 100 & 0.39 & 1.7 \\
+EoH-style & 5 & 0.410 $\pm$ 0.082 & 89.6 & 0.512 $\pm$ 0.034 & 100 & 0.19 & 0.9 \\
+LLM random search & 5 & 0.438 $\pm$ 0.059 & 85.8 & 0.608 $\pm$ 0.006 & 100 & 0.09 & 0.7 \\
+Generator only & 5 & 0.355 $\pm$ 0.135 & 92.6 & 0.374 $\pm$ 0.045 & 100 & 0.36 & 1.4 \\
++ Reviewer & 5 & 0.338 $\pm$ 0.093 & 89.4 & 0.442 $\pm$ 0.049 & 200 & 0.73 & 2.9 \\
++ Reviewer + Debug & 5 & 0.347 $\pm$ 0.087 & 95.8 & 0.465 $\pm$ 0.033 & 204 & 0.84 & 3.3 \\
+\hline
+\end{tabular}}
+\end{table*}
